@@ -2,6 +2,10 @@
 
 Touch the weather of any place in the world, live.
 
+**[Open Farweather](https://farweather-iota.vercel.app/)**
+
+![Farweather showing rain in Paris](cover.jpg)
+
 Search a city, country, mountain or landmark and your screen becomes a window there. If it is raining, wipe the drops away. If it is snowing, push the snow. The temperature changes how everything behaves: snow at 0° melts under your hand, snow at −14° flies off as powder.
 
 ## How it works
@@ -14,7 +18,7 @@ Search a city, country, mountain or landmark and your screen becomes a window th
 ## Data and credits
 
 - Weather: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0, free for non-commercial use), with [MET Norway](https://www.met.no/en) as backup
-- Places: Open-Meteo geocoding, [GeoNames](https://www.geonames.org/) and [Photon](https://photon.komoot.io/) using © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Places: Open-Meteo geocoding, [GeoNames](https://www.geonames.org/), [Photon](https://photon.komoot.io/) and [Nominatim](https://nominatim.org/), using © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - Typeface: Archivo (SIL Open Font License)
 
 Concept, design direction and decisions by Tegnoor Kaur. Built with AI.
